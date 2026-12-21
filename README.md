@@ -4,7 +4,7 @@ Static marketing site for the Petera app, built with [Astro](https://astro.build
 
 ## Requirements
 
-- Node.js ≥ 22.12.0
+- Node.js ≥ 22.23.4
 - npm
 
 ## Getting started
